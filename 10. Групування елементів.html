@@ -4,20 +4,20 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>Регулярные выражения</title>
+    <title>Регулярні вирази</title>
 </head>
 
 <body>
     <script>
-        let s = prompt("Введите номер телефона");
+        let s = prompt("Введіть номер телефону");
         checkPhone(s);
         function checkPhone(txt) {
             // (+38-067)333-22-23
             let r = /^(\(\+38(-| )\d{3}\))?\d{3}((-| )\d{2}){2}$/;
             if (r.test(txt))
-                alert("Дозвон!")
+                alert("Додзвон!")
             else
-                alert("Некорректный номер!")
+                alert("Некоректний номер!")
         }
     </script>
 </body>

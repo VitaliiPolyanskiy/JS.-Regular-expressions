@@ -1,20 +1,20 @@
 ﻿<!DOCTYPE html>
 
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
     <meta charset="utf-8" />
-    <title>Регулярные выражения</title>
+    <title>Регулярні вирази</title>
 </head>
 
 <body>
     <div style="background: #dddddd; padding: 10px; width: 257px">
         <form name="sf">
-            Поиск:<input type="text" name="what" />
-            <input type="button" value="Start" onclick="ss()" />
+            Пошук:<input type="text" name="what" />
+            <input type="button" value="Старт" onclick="ss()" />
             <br />
-            <input type="checkbox" name="icase" />Игнорировать регистр<br />
-            <input type="checkbox" name="exact" />Точное соответствие
+            <input type="checkbox" name="icase" />Ігнорувати регістр<br />
+            <input type="checkbox" name="exact" />Точний збіг
         </form>
     </div>
     <script>
@@ -33,11 +33,11 @@
             let t = srcText.innerText;
             let arr1 = t.match(r);
             if (arr1) {
-                alert("Найдено " + arr1.length + " соответствий!");
+                alert("Знайдено " + arr1.length + " збігів!");
                 srcText.innerHTML = t.replace(r, "<b>$1</b>")
             }
             else {
-                alert("Соответствий нет!")
+                alert("Збігів немає!")
                 sf.what.focus();
                 sf.what.select();
             }

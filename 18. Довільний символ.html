@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Регулярні вирази</title>
+</head>
+
+<body>
+    <script>
+        let i;
+        let s = prompt("Введіть рядок принаймні з 3-х символів");
+        if ((i = s.search(/.../)) == -1) {
+            alert("Менше 3-х");
+        }
+        else {
+            alert("Усе в порядку");
+        }
+    </script>
+</body>
+
+</html>

@@ -4,17 +4,17 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>Регулярные выражения</title>
+    <title>Регулярні вирази</title>
 </head>
 
 <body>
     <script>
-        let s = prompt("Введите любую строку", "");
+        let s = prompt("Введіть будь-який рядок", "");
         let a = s.match(/\d+/g);
         if (a)
             alert(a.join(', '));
         else
-            alert("Нет целых чисел");
+            alert("Немає цілих чисел");
 
     </script>
 </body>

@@ -4,15 +4,15 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>Регулярные выражения</title>
+    <title>Регулярні вирази</title>
 </head>
 
 <body>
-    <script type="text/javascript">
+    <script>
         let i;
-        let s = prompt("Что мы изучаем?");
-        if ((i = s.search(/^JavaScript$/)) == -1) {
-            alert("Забыли, да?");
+        let s = prompt("Як буде 'сірий' англійською?");
+        if ((i = s.search(/^gr[ae]y$/i)) == -1) {
+            alert("Неправильно...");
         }
         else {
             alert("Правильно!");
